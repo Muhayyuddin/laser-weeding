@@ -6,9 +6,9 @@ Robotic laser weeding offers a non-chemical approach to weed control without soi
 
 ## Data
 
-- [laser_regimes.csv](https://muhayyuddin.github.io/laser-weeding-review/data/laser_regimes.csv)
-- [laser_weeding_studies.csv](https://muhayyuddin.github.io/laser-weeding-review/data/laser_weeding_studies.csv)
-- [laser_weeding_studies.json](https://muhayyuddin.github.io/laser-weeding-review/data/laser_weeding_studies.json)
-- [laser_weeding_studies.xlsx](https://muhayyuddin.github.io/laser-weeding-review/data/laser_weeding_studies.xlsx)
-- [references.bib](https://muhayyuddin.github.io/laser-weeding-review/data/references.bib)
-- [reporting.csv](https://muhayyuddin.github.io/laser-weeding-review/data/reporting.csv)
+- [laser_regimes.csv](https://muhayyuddin.github.io/laser-weeding/data/laser_regimes.csv)
+- [laser_weeding_studies.csv](https://muhayyuddin.github.io/laser-weeding/data/laser_weeding_studies.csv)
+- [laser_weeding_studies.json](https://muhayyuddin.github.io/laser-weeding/data/laser_weeding_studies.json)
+- [laser_weeding_studies.xlsx](https://muhayyuddin.github.io/laser-weeding/data/laser_weeding_studies.xlsx)
+- [references.bib](https://muhayyuddin.github.io/laser-weeding/data/references.bib)
+- [reporting.csv](https://muhayyuddin.github.io/laser-weeding/data/reporting.csv)

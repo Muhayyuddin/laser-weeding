@@ -9,8 +9,8 @@ authors:
   - {family-names: "Bakht", given-names: "Ahsan Bidar"}
   - {family-names: "Seneviratne", given-names: "Lakmal"}
   - {family-names: "Hussain", given-names: "Irfan"}
-repository-code: "https://github.com/Muhayyuddin/laser-weeding-review"
-url: "https://muhayyuddin.github.io/laser-weeding-review/"
+repository-code: "https://github.com/Muhayyuddin/laser-weeding"
+url: "https://muhayyuddin.github.io/laser-weeding/"
 keywords: ["laser weeding", "robotic laser weeding", "laser weeding robot", "laser weed control", "weed detection", "deep learning", "artificial intelligence", "machine learning", "YOLO", "object detection", "computer vision", "vision-language models", "large language models", "foundation models", "smart farming", "precision agriculture", "precision weed management", "site-specific weed management", "non-chemical weed control", "agricultural robotics", "weeding robot", "CO2 laser", "thulium fibre laser", "blue diode laser", "review", "survey", "dataset"]
 license: CC-BY-4.0
 version: "3.0"
