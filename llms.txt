@@ -1,0 +1,14 @@
+# Robotic Laser Weeding: A Review of Deep Learning-Based Weed Detection, Laser-Based Weed Control, and Commercial Systems
+
+Muhayy Ud Din, Shuan Abraham, Ahmed Nader, Ahsan Bidar Bakht, Lakmal Seneviratne, Irfan Hussain
+
+Robotic laser weeding offers a non-chemical approach to weed control without soil disturbance or physical contact with the crop. A machine-vision system detects and localizes individual weeds, and a steered laser beam delivers a targeted thermal dose. This review examines vision-based weed detection and laser-based weed removal as a single perception-to-actuation problem, focusing on where the beam is aimed, what dose is delivered and which outcome is measured. We analysed 44 representative laser-weeding studies through structured extraction of the detection module, laser source and power, aim point, beam steering, crop, weed species, operating mode and reported performance. Another 87 references provide context. YOLO variants are used in 23 of the 44 studies, while 28 report perception metrics with differing definitions and evaluation conditions. Lettuce and maize are the most frequently studied crops, and Portulaca oleracea, Chenopodium album and Amaranthus spp. are frequent target weeds. Blue diode lasers predominate, followed by thulium fibre, CO₂ and near-infrared diode lasers, with reported powers ranging from 0.3 to 500 W. The evidence reveals a persistent gap between perception performance, targeting accuracy and biological weed control. Weeding or control was the principal outcome in 13 studies and biomass reduction in three. Laser type was identifiable in 29 studies. Inconsistent reporting of growth stage, spot size and assessment interval limits quantitative comparison. The review proposes a minimum reporting checklist, an integrated reference framework and research priorities for growth-stage-aware laser dosing, dynamic multi-target treatment and field-scale validation.
+
+## Data
+
+- [laser_regimes.csv](https://muhayyuddin.github.io/laser-weeding-review/data/laser_regimes.csv)
+- [laser_weeding_studies.csv](https://muhayyuddin.github.io/laser-weeding-review/data/laser_weeding_studies.csv)
+- [laser_weeding_studies.json](https://muhayyuddin.github.io/laser-weeding-review/data/laser_weeding_studies.json)
+- [laser_weeding_studies.xlsx](https://muhayyuddin.github.io/laser-weeding-review/data/laser_weeding_studies.xlsx)
+- [references.bib](https://muhayyuddin.github.io/laser-weeding-review/data/references.bib)
+- [reporting.csv](https://muhayyuddin.github.io/laser-weeding-review/data/reporting.csv)

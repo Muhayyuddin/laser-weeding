@@ -1,0 +1,28 @@
+﻿Weed (crop),Laser,Power,Exposure,Nominal energy,Outcome,Source (citation keys),Outcome type (Table 8),Growth stage or size,Aim point,Spot diameter,Outcome assessment timing
+"Solanum nigrum, sugar beet as model weed^ast",CO₂,50 W,NR,0.79–15 J (r),90% efficacy; energy rises from 0.79 J at 1 mm stem diameter to about 15 J at 1.8 mm,heisel2002laser,D,Stem diameter 1–1.8 mm,NR,NR,NR
+Amaranthus retroflexus,CO₂,500 W source,NR,25 J (m),Modelled threshold for 90% fresh-mass reduction,marx2012damage,M,NR,NR,NR,Fresh mass at two weeks
+Amaranthus palmeri (cotton),"Blue diode, 450 nm",5 W,2 s,10 J (r),"Overall kill, 47%, 63% and 72.35% in three field tests",mwitta2024diode,W,NR,Stem,Approx. 4 mm beam width,NR
+Chenopodium album (lettuce),Thulium,50 W,0.5 s,25 J (c),"Conveyor hit rate, 99.2%. Single-pass field success, 80%.",wane2026realworld,W,NR,Meristem,5 mm beam width,Single field pass
+"Chenopodium album, Stellaria media, Polygonum spp. (carrot, beetroot)",Thulium,200 W,50–200 ms,10–40 J (r),"First-pass effectiveness, 75.8% in carrot and 74.7% in beetroot",czymmek2026field,W,Cotyledon to four-leaf,Spiral across weed bounding box,NR,NR
+"Chamomile, knotweed (carrot)",Thulium,50 W,NR,NR,"Spiral scan time about 22 ms, a hardware limit",czymmek2024development,I,NR,NR,NR,NR
+Portulaca oleracea (lettuce),Blue diode,30 W,Up to 1 s (pretest),Up to 30 J (c),"Overall weeding rate in the system trial, 76.9%",wang2025intrarow,W,NR,NR,NR,NR
+Portulaca oleracea (lettuce),Blue diode,100 or 50 W,0.25 or 0.4 s,25 or 20 J (c),Removal in all replicates at the respective settings,hu2024novel,D,NR,NR,NR,NR
+Portulaca oleracea (sweet corn),NIR diode,75 or 110 W,50 ms,3.75 or 5.50 J (c),Removal in all trials at 50 ms,zhang2026sweetcorn,D,NR,NR,NR,NR
+Brassica rapa (model for onion production),Blue diode,60 W,0.5–3 s,30–180 J (c),"Ten-day mortality, 6/10 at 2 s and 9/10 at 3 s",malik2026delta,W,NR,Leaf emergence point,NR,10 days after treatment
+Veronica didyma (rapeseed),"Fibre, 1 µm",100 W,Scanned at 80 mm s^-1,NR,No resprouting within 15 days,qin2024veronica,D,NR,NR,NR,15 days
+Polygonum hydropiper,NR,NR,NR,NR,Mean cutting time 0.308 s with a 2 mm spot .,wang2025targeting,I,NR,NR,2 mm (static cutting test),NR
+"Chenopodium album, Sinapis arvensis",CO₂,NR,Stem cut,0.9 and 2.3 J mm^-1 (r),90% biomass reduction when the stem was cut below the meristem,heisel2001cutting,B,NR,Stem below meristem,NR,NR
+Raphanus raphanistrum,"Blue diode array, 445 nm",about 97 W,0.5–16 s,0.5 J mm^-2 (r),Controlled at the earliest growth stage; mostly uncontrolled at 2.0 J mm^-2 at the latest stage,walsh2025diode,D,Earliest and latest stages tested,NR,NR,NR
+"Dicotyledonous species, Alopecurus myosuroides","Thulium, 2 µm, 2 mm spot",50 W,NR,NR,Highest efficacy at the cotyledon and one-leaf stages; regrowth of most species at the four-leaf stage,andreasen2024common,D,Cotyledon to four-leaf,NR,2 mm,NR
+Echinochloa crus-galli,CO₂,500 W source,NR,54 J (m),Modelled threshold for 90% fresh-mass reduction,marx2012damage,M,NR,NR,NR,Fresh mass at two weeks
+Eleusine indica,NR,NR,NR,NR,Mean cutting time 0.384 s with a 2 mm spot .,wang2025targeting,I,NR,NR,2 mm (static cutting test),NR
+Lolium rigidum,"NIR diode, 975 nm",25 W,1–60 s,76.4 J mm^-2 (r),Complete control at the three- and seven-leaf stages,coleman2021low,D,Three- and seven-leaf,NR,NR,NR
+Lolium rigidum,"Blue diode array, 445 nm",about 97 W,0.5–16 s,0.2–0.5 J mm^-2 (r),Controlled at the earliest stage; 2.0 J mm^-2 or more at the latest stage,walsh2025diode,D,Earliest and latest stages tested,NR,NR,NR
+"Echinochloa crus-galli, Nicotiana tabacum (model species)",CO₂ and 940 nm diode,NR,NR,NR,"Dose for 90% effect determined per wavelength, growth stage and species; CO₂ more efficient than diode",woltjen2008plant,D,NR,NR,NR,7 days after treatment
+Elytrigia repens (tomato),Blue diode,0.3–5 W,6 s at 5 W,"30 J (c), 35 J (r)","Complete stem cuts, 84%, 85% and 97% at 0.3, 1 and 5 W",rakhmatulin2020concept,I,"35 days, shoots under 100 mm",Stem,0.80 mm at 5 W,Immediate stem cut
+Elymus repens (from rhizome fragments),"Thulium, 2 µm, 2 mm spot",50 W,NR,1.6 J mm^-2 (r),Almost all plants from one-node fragments killed after two treatments,andreasen2024couch,W,Plants from one-node rhizome fragments,NR,2 mm,21 days after the second treatment
+"Maize weeds, including Echinochloa and Amaranthus",Blue diode,NR,Scanned,13 and 15 J mm^-1 (r),"Grass and broadleaf settings, respectively. About 85% control by dry weight .",zhu2022yolox,B,NR,NR,NR,NR
+"Pigweed, purslane, nutsedge",NR,NR,Up to 60 s,NR,"Removal success, 96% and 97% at two sites",moeinnia2026liteweed,W,NR,NR,NR,NR
+Mixed flora (cabbage),NR,NR,NR,NR,"Mean weeding rate across four densities, 88.63%",gao2026intelligent,W,NR,NR,NR,NR
+Mixed flora (Salvia miltiorrhiza),"Fibre, 1 µm",300 W,NR,NR,Weed control rate 90.2%,cao2026salvia,W,NR,NR,NR,NR
+"Mixed flora (beet, pea, spinach)","CO₂, 8×150 W",150 W each,NR,NR,Weed biomass reduced by at least 97% relative to the untreated control,sosnoskie2025laser,B,NR,NR,NR,Season end

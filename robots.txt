@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhayyuddin.github.io/laser-weeding-review/sitemap.xml

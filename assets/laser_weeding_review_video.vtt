@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:16.110
+This study reviews robotic laser weeding, and proposes a reporting checklist and a reference framework for the field. In laser weeding, a camera finds each weed, and a laser beam heats it until it dies, without herbicides and without disturbing the soil.
+
+2
+00:00:17.110 --> 00:00:30.780
+Every laser weeder runs the same loop. It takes an image of the crop row, separates crop from weed, finds the aim point, tracks the targets, fires the laser, and checks the result. Each step depends on the one before it.
+
+3
+00:00:31.780 --> 00:00:43.750
+Because the steps form one chain, we review the whole chain as a single problem, from three sides: how weeds are detected, how the laser removes them, and which complete systems already work in the field.
+
+4
+00:00:44.750 --> 00:01:06.400
+To do this, we read 131 publications. Of these, 44 are the laser-weeding studies at the core of the review, and the other 87 give context, such as datasets and related reviews. The chart shows how young the field is: 34 of the 44 core studies appeared between 2024 and 2026.
+
+5
+00:01:07.400 --> 00:01:21.180
+For a laser weeder, detection has a special requirement. A sprayer only needs a box around the weed. A laser spot is a few millimetres wide, and it must hit the growing point. So a laser needs a point, not a region.
+
+6
+00:01:22.180 --> 00:01:37.390
+Yet most systems still detect boxes. Of the 44 studies, 23 use a detector from the YOLO family, chosen for its speed. Reported accuracy is mostly above 80 percent, but only a few studies locate the stem itself.
+
+7
+00:01:38.390 --> 00:01:59.890
+A newer option is the vision-language model, which is prompted in plain language. Nine recent studies apply such models, including large language models like ChatGPT and Gemini, to weed recognition. They need few labels, but zero-shot accuracy is still below a trained YOLO detector, and none has yet been connected to a laser.
+
+8
+00:02:00.890 --> 00:02:10.700
+Once the weed is found, a laser must kill it. Blue diode lasers are the most common source, followed by thulium fibre and carbon dioxide lasers.
+
+9
+00:02:15.270 --> 00:02:21.350
+What decides the result is not power but energy: power multiplied by exposure time.
+
+10
+00:02:29.920 --> 00:02:41.500
+Outside the laboratory, three systems are documented in peer-reviewed studies: the Carbon Robotics LaserWeeder, the European WeLASER robot, and a robot developed with Westhof Bio.
+
+11
+00:02:51.040 --> 00:03:02.920
+Across all of this, one problem keeps returning: incomplete reporting. Many studies leave out the laser type, the operating mode, or the weed species, so their results cannot be compared fairly.
+
+12
+00:03:03.920 --> 00:03:19.860
+In response, we propose a reference framework with three loops. A fast loop decides where to aim. A slower prescription loop decides how to treat each weed, from its species and growth stage. And a learning loop improves the system from the outcome of every shot.
+
+13
+00:03:20.860 --> 00:03:43.130
+Finally, we suggest three directions for future work. First, report a common minimum set of parameters, using our checklist. Second, move perception from boxes to stems, and adapt the laser dose to the growth stage. Third, validate at field scale over whole seasons, with moving machines, many targets, and measurements of kill rate, crop injury, and energy per hectare.
+
+14
+00:03:50.650 --> 00:03:51.900
+Thank you for watching.
