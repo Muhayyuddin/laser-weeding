@@ -251,7 +251,7 @@ dialog form{text-align:right;margin-bottom:8px}
 
 <section class="band videoband" id="video"><div class="wrap">
   <h2>Video summary of the review (3 min 54 s)</h2>
-  <p class="lead">The video walks through the review in fourteen slides: how a laser weeder works, what the 44 studies show, the proposed reference framework and three directions for future work. The video plays with sound; use the button below the player to turn it off. You can turn on English captions in the player controls.</p>
+  <p class="lead">The video walks through the review in fourteen slides: how a laser weeder works, what the 44 studies show, the proposed reference framework and three directions for future work. The video plays with sound. If your browser does not start it automatically, press play; use the button below the player to turn the sound off. You can turn on English captions in the player controls.</p>
   <div class="player">
     <video id="vid" controls autoplay playsinline preload="metadata" poster="assets/video_poster.jpg" aria-label="Video summary of the review Robotic Laser Weeding">
       <source src="assets/laser_weeding_review_video.mp4" type="video/mp4">
@@ -436,12 +436,12 @@ dialog form{text-align:right;margin-bottom:8px}
 </div></section>
 
 <section class="band white" id="files"><div class="wrap">
-  <h2>Download the study data and figure scripts</h2>
-  <p class="lead">Download the data, bibliography and plotting code used in the review.</p>
+  <h2>Download the study data</h2>
+  <p class="lead">Download the study data used in the review.</p>
   <div class="files">
     <a href="data/laser_weeding_studies.xlsx"><b>Study sheet (Excel)</b><span>44 studies, 27 treatment regimes, reporting indicators and summary statistics</span></a>
 <a href="data/laser_weeding_studies.csv"><b>Study records · CSV</b><span>All 44 records and DOI links</span></a>
-<a href="data/laser_weeding_studies.json"><b>Study records · JSON</b><span>Machine-readable research data</span></a><a href="data/laser_regimes.csv"><b>Laser regimes · CSV</b><span>26 core regimes and one earlier experiment</span></a><a href="data/reporting.csv"><b>Reporting · CSV</b><span>Study-level indicators</span></a><a href="data/references.bib"><b>Bibliography · BibTeX</b><span>131 references</span></a><a href="figure_scripts.zip"><b>Figure scripts · ZIP</b><span>Python source and requirements</span></a><a href="assets/laser_weeding_review_video.vtt"><b>Captions · WebVTT</b><span>English narration</span></a>
+<a href="data/laser_weeding_studies.json"><b>Study records · JSON</b><span>Machine-readable research data</span></a><a href="data/laser_regimes.csv"><b>Laser regimes · CSV</b><span>26 core regimes and one earlier experiment</span></a>
   </div>
 </div></section>
 
@@ -501,16 +501,15 @@ const vid = $('vid'), snd = $('sound');
 if (vid) {
   for (const track of vid.textTracks) track.mode = 'disabled';
   const label = () => { snd.textContent = vid.muted ? 'Turn sound on' : 'Turn sound off'; snd.setAttribute('aria-pressed', String(!vid.muted)); };
-  snd.addEventListener('click', e => { e.stopPropagation(); vid.muted = !vid.muted; vid.dataset.userMuted = vid.muted ? '1' : '0'; if (!vid.muted) vid.play().catch(() => {}); label(); });
+  snd.addEventListener('click', e => { e.stopPropagation(); vid.muted = !vid.muted; if (!vid.muted) vid.play().catch(() => {}); label(); });
   vid.addEventListener('volumechange', label);
-  // Start with sound. Browsers may refuse sound before the visitor has interacted with the page;
-  // in that case play muted and switch the sound on at the first click, tap or key press.
-  vid.muted = false;
-  const unmuteOnce = () => { if (vid.dataset.userMuted !== '1') { vid.muted = false; vid.play().catch(() => {}); }
-    ['pointerdown','keydown','touchstart'].forEach(ev => document.removeEventListener(ev, unmuteOnce, true)); };
+  // Sound is always on by default; the video is never muted automatically.
+  // Browsers allow autoplay with sound only after the visitor has interacted with the site.
+  // If autoplay is refused, the video waits with sound on, and a click on play starts it with sound.
+  vid.muted = false; vid.volume = 1;
   const p = vid.play();
-  if (p) p.catch(() => { vid.muted = true; vid.play().catch(() => {});
-    ['pointerdown','keydown','touchstart'].forEach(ev => document.addEventListener(ev, unmuteOnce, true)); });
+  if (p) p.catch(() => { vid.pause(); vid.muted = false; vid.classList.add('waiting'); });
+  vid.addEventListener('play', () => vid.classList.remove('waiting'));
   label();
 }
 render();
